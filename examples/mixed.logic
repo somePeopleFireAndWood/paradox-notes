@@ -1,0 +1,3 @@
+# 句卡 B 无论 A 如何，正文都为真。
+A := IS_FALSE(A) AND IS_TRUE(B)
+B := IS_TRUE(A) OR TRUE

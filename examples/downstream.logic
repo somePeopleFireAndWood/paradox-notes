@@ -1,0 +1,3 @@
+# 选择上游解时，要不要受下游悖论影响？
+A := IS_TRUE(A)
+B := IS_TRUE(A) OR IS_FALSE(B)

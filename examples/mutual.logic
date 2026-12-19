@@ -1,0 +1,5 @@
+# 两张卡互相引用，没有经典解。
+A := IS_TRUE(B)
+B := IS_FALSE(A)
+SeeA := IS_PARADOX(A)
+SeeB := IS_PARADOX(B)

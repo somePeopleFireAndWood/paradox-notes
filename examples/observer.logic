@@ -1,0 +1,8 @@
+# 判断不是证明。D 与 E 的正文逐字相同，句卡不同。
+A := IS_FALSE(A)
+B := IS_PARADOX(A)
+C := IS_TRUE(B)
+D := NOT IS_TRUE(D)
+E := NOT IS_TRUE(D)
+Absent := NULL
+Check := IS_NULL(Absent)

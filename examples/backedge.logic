@@ -1,0 +1,3 @@
+# 与 observer 中 A、B 对比：括号中永远是假，却产生了反向引用。
+A := IS_FALSE(A) OR (FALSE AND IS_TRUE(B))
+B := IS_PARADOX(A)

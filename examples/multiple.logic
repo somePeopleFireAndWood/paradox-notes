@@ -1,0 +1,4 @@
+# 多个解应分开列出。观察者与每个解分别关联。
+A := IS_TRUE(A)
+B := IS_TRUE(A)
+C := IS_PARADOX(A)

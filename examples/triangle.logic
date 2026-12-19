@@ -1,0 +1,4 @@
+# 三个位置完全对称。NOT IS_TRUE(X) 不等于 IS_FALSE(X)。
+A := NOT IS_TRUE(B)
+B := NOT IS_TRUE(C)
+C := NOT IS_TRUE(A)
